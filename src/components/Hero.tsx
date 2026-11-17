@@ -100,9 +100,15 @@ export default function Hero() {
 
             {/* Main Title & Anniversary Tag */}
             <div>
-              <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-amber-500/15 border border-amber-500/30 text-amber-300 text-[11px] sm:text-xs font-bold uppercase tracking-widest mb-2.5">
-                <Award className="w-3.5 h-3.5 text-amber-400 shrink-0" />
-                <span>1991 — 2026</span>
+              <div className="flex flex-wrap items-center justify-center lg:justify-start gap-2 mb-2.5">
+                <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-amber-500/15 border border-amber-500/30 text-amber-300 text-[11px] sm:text-xs font-bold uppercase tracking-widest">
+                  <Award className="w-3.5 h-3.5 text-amber-400 shrink-0" />
+                  <span>1991 — 2026</span>
+                </span>
+                <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-500/15 border border-emerald-500/30 text-emerald-300 text-[11px] sm:text-xs font-bold tracking-wide">
+                  <CheckCircle2 className="w-3.5 h-3.5 text-emerald-400 shrink-0" />
+                  <span>Beginners Welcome • Ages 10–60+</span>
+                </span>
               </div>
               <h1 className="text-2xl sm:text-4xl lg:text-5xl xl:text-6xl font-black text-white tracking-tight leading-[1.12]">
                 35 YEARS OF{" "}
@@ -147,25 +153,27 @@ export default function Hero() {
             <div className="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-2.5 pt-2">
               <a
                 href={getRoutePath("#branches")}
-                className="w-full sm:w-auto wsa-btn-gold text-xs sm:text-sm font-bold"
+                className="w-full sm:w-auto wsa-btn-gold text-xs sm:text-sm font-bold shadow-lg shadow-amber-500/20"
               >
                 <Users className="w-4 h-4 text-slate-950 shrink-0" />
-                BEGIN YOUR WING CHUN JOURNEY
+                FIND A DOJO & JOIN
               </a>
-              <a
-                href={getRoutePath("/affiliation")}
-                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 py-3 rounded-full bg-gradient-to-r from-red-800 to-red-700 hover:from-red-700 hover:to-red-600 text-white font-bold text-xs sm:text-sm shadow-card transition-all hover:-translate-y-0.5 hover:shadow-card-hover"
-              >
-                <Building2 className="w-4 h-4 text-amber-300 shrink-0" />
-                AFFILIATE YOUR ACADEMY
-              </a>
-              <a
-                href={getRoutePath("#verify")}
-                className="w-full sm:w-auto wsa-btn-ghost text-xs"
-              >
-                <ShieldCheck className="w-4 h-4 text-emerald-400 shrink-0" />
-                VERIFY CREDENTIAL
-              </a>
+              <div className="flex w-full sm:w-auto gap-2">
+                <a
+                  href={getRoutePath("/affiliation")}
+                  className="flex-1 sm:flex-none inline-flex items-center justify-center gap-1.5 px-4 py-2.5 rounded-full bg-slate-900/90 hover:bg-slate-850 text-slate-200 hover:text-white border border-slate-700/80 font-bold text-xs shadow-card transition-all"
+                >
+                  <Building2 className="w-3.5 h-3.5 text-amber-300 shrink-0" />
+                  <span>Affiliate Academy</span>
+                </a>
+                <a
+                  href={getRoutePath("#verify")}
+                  className="flex-1 sm:flex-none inline-flex items-center justify-center gap-1.5 px-4 py-2.5 rounded-full bg-slate-900/90 hover:bg-slate-850 text-slate-200 hover:text-white border border-slate-700/80 font-bold text-xs shadow-card transition-all"
+                >
+                  <ShieldCheck className="w-3.5 h-3.5 text-emerald-400 shrink-0" />
+                  <span>Verify Credential</span>
+                </a>
+              </div>
             </div>
 
             {/* Professional National Statistics */}

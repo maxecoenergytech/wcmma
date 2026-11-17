@@ -505,6 +505,19 @@ Submitted via official portal: https://www.wcmaaindia.com/#join`;
                     </div>
                   </div>
 
+                  {/* Non-Profit Association Fee Transparency Banner */}
+                  <div className="p-3.5 rounded-xl bg-slate-950/90 border border-slate-700/80 flex items-start gap-3 shadow-inner">
+                    <CheckCircle2 className="w-5 h-5 text-emerald-400 shrink-0 mt-0.5" />
+                    <div className="text-xs text-slate-300 leading-relaxed">
+                      <strong className="text-white block font-bold mb-0.5">
+                        Nominal & Transparent Association Fees:
+                      </strong>
+                      <span className="text-slate-400">
+                        WCMAA India is a registered non-profit educational martial society (Regn. 2677/91). Monthly dojo training dues are modest, standardized, and free of commercial lock-in contracts. You will receive your branch's exact schedule and nominal fee structure upon submitting or via direct WhatsApp inquiry below.
+                      </span>
+                    </div>
+                  </div>
+
                   {/* Required Physical Documents Callout */}
                   <div className="p-3.5 rounded-xl bg-amber-500/10 border border-amber-500/30 flex items-start gap-3">
                     <FileText className="w-5 h-5 text-amber-400 shrink-0 mt-0.5" />

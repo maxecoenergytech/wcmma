@@ -5,6 +5,7 @@ import TrustBar from "@/components/TrustBar";
 import HeritageTimeline from "@/components/HeritageTimeline";
 import AboutSection from "@/components/AboutSection";
 import TrainingPathway from "@/components/TrainingPathway";
+import BeginnerOrientationGuide from "@/components/BeginnerOrientationGuide";
 import WhyTrainSection from "@/components/WhyTrainSection";
 import BranchLocator from "@/components/BranchLocator";
 import Leadership from "@/components/Leadership";
@@ -40,6 +41,9 @@ export default function SimpleLayout() {
 
       {/* 6. The Art of Wing Chun */}
       <TrainingPathway />
+
+      {/* 6B. Beginner Orientation Guide */}
+      <BeginnerOrientationGuide />
 
       {/* 7. Why WCMAA India (6 Core Pillars) */}
       <WhyTrainSection />

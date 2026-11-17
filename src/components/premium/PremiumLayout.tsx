@@ -5,6 +5,7 @@ import TrustBar from "@/components/TrustBar";
 import HeritageTimeline from "@/components/HeritageTimeline";
 import AboutSection from "@/components/AboutSection";
 import TrainingPathway from "@/components/TrainingPathway";
+import BeginnerOrientationGuide from "@/components/BeginnerOrientationGuide";
 import WoodenDummySection from "@/components/WoodenDummySection";
 import WhyTrainSection from "@/components/WhyTrainSection";
 import IndiaDojoMap from "@/components/IndiaDojoMap";
@@ -43,6 +44,9 @@ export default function PremiumLayout() {
 
       {/* 6. Section: The Art of Wing Chun (5 Interactive Cards) */}
       <TrainingPathway />
+
+      {/* 6B. Section: Beginner Orientation Guide (What to Expect on Day 1) */}
+      <BeginnerOrientationGuide />
 
       {/* 7. Section: Wooden Dummy Apparatus (Train The Structure. Develop The Skill.) */}
       <WoodenDummySection />
