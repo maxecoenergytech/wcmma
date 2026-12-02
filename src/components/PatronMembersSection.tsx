@@ -28,6 +28,7 @@ export default function PatronMembersSection() {
     { label: "Advisory & Legal", value: "Advisory & Legal" },
     { label: "District Leadership", value: "District Leadership" },
     { label: "Senior Instructors", value: "Senior Instructors" },
+    { label: "Association Members", value: "Association Members" },
   ];
 
   const filteredMembers = patronMembersData.filter((member) => {

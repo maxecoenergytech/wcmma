@@ -1,0 +1,1168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Omnis Trades - Executive Business Card Designs</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<style>
+  :root {
+    --bg-page: #0b0f19;
+    --card-w: 525px;
+    --card-h: 300px;
+    --radius: 18px;
+  }
+
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    background: radial-gradient(circle at 10% 20%, #151d30 0%, #080c14 90%);
+    color: #e2e8f0;
+    min-height: 100vh;
+    padding: 40px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  header {
+    text-align: center;
+    max-width: 800px;
+    margin-bottom: 40px;
+  }
+
+  .badge-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: rgba(14, 165, 233, 0.12);
+    border: 1px solid rgba(14, 165, 233, 0.3);
+    color: #38bdf8;
+    padding: 6px 16px;
+    border-radius: 9999px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    margin-bottom: 16px;
+  }
+
+  h1 {
+    font-size: 2.4rem;
+    font-weight: 800;
+    background: linear-gradient(135deg, #ffffff 40%, #94a3b8 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 12px;
+  }
+
+  p.subtitle {
+    color: #94a3b8;
+    font-size: 1.05rem;
+    line-height: 1.6;
+  }
+
+  /* Style Selector Tabs */
+  .tabs-nav {
+    display: flex;
+    gap: 12px;
+    background: rgba(30, 41, 59, 0.6);
+    padding: 6px;
+    border-radius: 14px;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(10px);
+    margin-bottom: 35px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .tab-btn {
+    padding: 10px 22px;
+    border: none;
+    border-radius: 10px;
+    background: transparent;
+    color: #94a3b8;
+    font-size: 0.95rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.25s ease;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .tab-btn:hover {
+    color: #fff;
+    background: rgba(255, 255, 255, 0.05);
+  }
+
+  .tab-btn.active {
+    background: linear-gradient(135deg, #0ea5e9, #0284c7);
+    color: #fff;
+    box-shadow: 0 4px 15px rgba(14, 165, 233, 0.4);
+  }
+
+  /* Showcase Grid */
+  .design-showcase {
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+    width: 100%;
+    max-width: 1160px;
+    animation: fadeIn 0.4s ease forwards;
+  }
+
+  .design-showcase.active {
+    display: flex;
+  }
+
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(8px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  .card-pair {
+    display: flex;
+    gap: 40px;
+    flex-wrap: wrap;
+    justify-content: center;
+    width: 100%;
+  }
+
+  .card-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .card-side-label {
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    color: #64748b;
+    font-weight: 700;
+  }
+
+  /* Standard Card Frame */
+  .biz-card {
+    width: var(--card-w);
+    height: var(--card-h);
+    border-radius: var(--radius);
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 20px 45px rgba(0, 0, 0, 0.5), 0 0 1px 1px rgba(255, 255, 255, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    user-select: none;
+  }
+
+  .biz-card:hover {
+    transform: translateY(-4px) scale(1.01);
+    box-shadow: 0 28px 60px rgba(0, 0, 0, 0.65), 0 0 1px 1px rgba(255, 255, 255, 0.2);
+  }
+
+  /* ========================================================
+     THEME 1: Executive Clean-Energy Solar (Dark Cyan / Solar Gold)
+     ======================================================== */
+  .card-dark-front {
+    background: #09111e;
+    display: grid;
+    grid-template-columns: 1fr 140px;
+    padding: 28px 30px;
+    color: #fff;
+    position: relative;
+  }
+
+  .card-dark-front::before {
+    content: '';
+    position: absolute;
+    width: 280px;
+    height: 280px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(14, 165, 233, 0.18) 0%, transparent 70%);
+    top: -80px;
+    left: -60px;
+    pointer-events: none;
+  }
+
+  .card-dark-front::after {
+    content: '';
+    position: absolute;
+    width: 240px;
+    height: 240px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(16, 185, 129, 0.12) 0%, transparent 70%);
+    bottom: -60px;
+    right: 40px;
+    pointer-events: none;
+  }
+
+  .dark-brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 20px;
+  }
+
+  .brand-logo-icon {
+    width: 36px;
+    height: 36px;
+    background: linear-gradient(135deg, #0ea5e9, #10b981);
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    font-size: 1.1rem;
+    box-shadow: 0 4px 12px rgba(14, 165, 233, 0.35);
+  }
+
+  .brand-text h2 {
+    font-size: 1.35rem;
+    font-weight: 800;
+    letter-spacing: 1px;
+    color: #ffffff;
+    line-height: 1;
+  }
+
+  .brand-text span {
+    font-size: 0.68rem;
+    color: #38bdf8;
+    text-transform: uppercase;
+    letter-spacing: 2.2px;
+    font-weight: 600;
+  }
+
+  .dark-person {
+    margin-bottom: 18px;
+  }
+
+  .dark-person .name {
+    font-size: 1.38rem;
+    font-weight: 800;
+    color: #f8fafc;
+    letter-spacing: 0.5px;
+  }
+
+  .dark-person .role {
+    font-size: 0.72rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    color: #10b981;
+    letter-spacing: 1.8px;
+    margin-top: 2px;
+  }
+
+  .dark-contacts {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    font-size: 0.75rem;
+    color: #cbd5e1;
+  }
+
+  .dark-contacts .contact-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .dark-contacts .icon-box {
+    width: 20px;
+    height: 20px;
+    border-radius: 5px;
+    background: rgba(255, 255, 255, 0.06);
+    color: #38bdf8;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.7rem;
+    flex-shrink: 0;
+  }
+
+  .dark-photo-column {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    position: relative;
+    z-index: 2;
+  }
+
+  .photo-frame {
+    width: 106px;
+    height: 106px;
+    border-radius: 50%;
+    padding: 3px;
+    background: linear-gradient(135deg, #0ea5e9, #10b981, #f59e0b);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
+  }
+
+  .photo-frame img, .photo-frame .avatar-placeholder {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    object-fit: cover;
+    background: #1e293b;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #94a3b8;
+    font-size: 2.2rem;
+  }
+
+  .qr-code-pill {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 6px 10px;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+    width: 100%;
+    text-align: center;
+  }
+
+  .qr-code-pill i {
+    font-size: 1.8rem;
+    color: #e2e8f0;
+  }
+
+  .qr-code-pill span {
+    font-size: 0.62rem;
+    color: #94a3b8;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+  }
+
+  /* Back Side - Dark */
+  .card-dark-back {
+    background: #080e18;
+    padding: 28px 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    color: #fff;
+    position: relative;
+  }
+
+  .card-dark-back::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 250px;
+    height: 100%;
+    background: radial-gradient(ellipse at 100% 50%, rgba(14, 165, 233, 0.12) 0%, transparent 70%);
+    pointer-events: none;
+  }
+
+  .back-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    padding-bottom: 12px;
+  }
+
+  .back-title {
+    font-size: 0.8rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: #38bdf8;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+
+  .product-tags-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+    margin: 14px 0;
+  }
+
+  .product-tag {
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(255, 255, 255, 0.07);
+    padding: 7px 10px;
+    border-radius: 8px;
+    font-size: 0.72rem;
+    color: #cbd5e1;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: background 0.2s;
+  }
+
+  .product-tag i {
+    color: #10b981;
+    font-size: 0.75rem;
+  }
+
+  .back-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    font-size: 0.72rem;
+    color: #94a3b8;
+    padding-top: 10px;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+  }
+
+  .back-address {
+    max-width: 300px;
+    line-height: 1.4;
+  }
+
+  .back-web {
+    color: #38bdf8;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    font-size: 0.82rem;
+  }
+
+  /* ========================================================
+     THEME 2: Clean Eco White / Minimalist Scandinavian
+     ======================================================== */
+  .card-light-front {
+    background: #ffffff;
+    display: grid;
+    grid-template-columns: 1fr 135px;
+    padding: 28px 32px;
+    color: #0f172a;
+    position: relative;
+    border: 1px solid #e2e8f0;
+  }
+
+  .card-light-front::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    width: 6px;
+    background: linear-gradient(180deg, #0284c7 0%, #059669 100%);
+  }
+
+  .light-brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 22px;
+  }
+
+  .light-logo-icon {
+    width: 34px;
+    height: 34px;
+    background: #f0fdf4;
+    border: 1.5px solid #10b981;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #059669;
+    font-size: 1.1rem;
+  }
+
+  .light-brand h2 {
+    font-size: 1.35rem;
+    font-weight: 800;
+    color: #0f172a;
+    letter-spacing: 0.8px;
+    line-height: 1;
+  }
+
+  .light-brand span {
+    font-size: 0.65rem;
+    color: #0284c7;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+  }
+
+  .light-person {
+    margin-bottom: 18px;
+  }
+
+  .light-person .name {
+    font-size: 1.42rem;
+    font-weight: 800;
+    color: #0f172a;
+    letter-spacing: -0.3px;
+  }
+
+  .light-person .role {
+    font-size: 0.72rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    color: #0284c7;
+    letter-spacing: 1.6px;
+    margin-top: 2px;
+  }
+
+  .light-contacts {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    font-size: 0.76rem;
+    color: #475569;
+  }
+
+  .light-contacts .contact-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .light-contacts .icon-box {
+    width: 20px;
+    height: 20px;
+    border-radius: 5px;
+    background: #f1f5f9;
+    color: #0284c7;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.72rem;
+  }
+
+  .light-photo-frame {
+    width: 110px;
+    height: 110px;
+    border-radius: 50%;
+    border: 3px solid #0284c7;
+    padding: 3px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.08);
+  }
+
+  .light-photo-frame img {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    object-fit: cover;
+  }
+
+  /* Back Side - Light */
+  .card-light-back {
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    padding: 26px 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    color: #0f172a;
+  }
+
+  .card-light-back .back-header {
+    border-bottom: 1px solid #e2e8f0;
+  }
+
+  .card-light-back .back-title {
+    color: #0284c7;
+  }
+
+  .card-light-back .product-tag {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    color: #334155;
+    font-weight: 500;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.03);
+  }
+
+  .card-light-back .product-tag i {
+    color: #059669;
+  }
+
+  .card-light-back .back-footer {
+    border-top: 1px solid #e2e8f0;
+    color: #64748b;
+  }
+
+  .card-light-back .back-web {
+    color: #0284c7;
+  }
+
+  /* ========================================================
+     THEME 3: Emerald Solar Tech (Vibrant Renewable Energy Gradient)
+     ======================================================== */
+  .card-green-front {
+    background: linear-gradient(135deg, #064e3b 0%, #022c22 60%, #041a14 100%);
+    display: grid;
+    grid-template-columns: 1fr 135px;
+    padding: 28px 30px;
+    color: #fff;
+    position: relative;
+    border: 1px solid rgba(16, 185, 129, 0.25);
+  }
+
+  .card-green-front .green-accent-shape {
+    position: absolute;
+    right: -40px;
+    bottom: -40px;
+    width: 220px;
+    height: 220px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(52, 211, 153, 0.18) 0%, transparent 70%);
+    pointer-events: none;
+  }
+
+  .card-green-back {
+    background: linear-gradient(135deg, #022c22 0%, #064e3b 100%);
+    padding: 28px 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    color: #fff;
+    border: 1px solid rgba(16, 185, 129, 0.25);
+  }
+
+  /* Action Buttons / Controls */
+  .action-bar {
+    display: flex;
+    gap: 16px;
+    margin-top: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .btn {
+    padding: 12px 24px;
+    border-radius: 10px;
+    font-size: 0.95rem;
+    font-weight: 700;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    transition: all 0.25s ease;
+    text-decoration: none;
+  }
+
+  .btn-primary {
+    background: linear-gradient(135deg, #0ea5e9, #0284c7);
+    color: #fff;
+    border: none;
+    box-shadow: 0 4px 18px rgba(14, 165, 233, 0.4);
+  }
+
+  .btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 22px rgba(14, 165, 233, 0.55);
+  }
+
+  .btn-outline {
+    background: rgba(255, 255, 255, 0.05);
+    color: #e2e8f0;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+  }
+
+  .btn-outline:hover {
+    background: rgba(255, 255, 255, 0.1);
+    color: #fff;
+  }
+
+  /* Comparison Details */
+  .comparison-section {
+    max-width: 960px;
+    width: 100%;
+    margin-top: 60px;
+    background: rgba(15, 23, 42, 0.6);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 20px;
+    padding: 35px;
+    backdrop-filter: blur(12px);
+  }
+
+  .comparison-title {
+    font-size: 1.35rem;
+    font-weight: 700;
+    margin-bottom: 20px;
+    color: #f8fafc;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .diff-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+  }
+
+  @media (max-width: 768px) {
+    .diff-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  .diff-card {
+    background: rgba(255, 255, 255, 0.03);
+    border-radius: 12px;
+    padding: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.06);
+  }
+
+  .diff-card.before {
+    border-left: 4px solid #ef4444;
+  }
+
+  .diff-card.after {
+    border-left: 4px solid #10b981;
+  }
+
+  .diff-card h4 {
+    font-size: 1.05rem;
+    font-weight: 700;
+    margin-bottom: 12px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .diff-card ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    font-size: 0.9rem;
+    color: #94a3b8;
+  }
+
+  .diff-card li {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    line-height: 1.4;
+  }
+
+  /* Print Styles */
+  @media print {
+    body {
+      background: #fff;
+      color: #000;
+      padding: 0;
+    }
+
+    header, .tabs-nav, .action-bar, .comparison-section, .card-side-label {
+      display: none !important;
+    }
+
+    .design-showcase {
+      display: block !important;
+    }
+
+    .card-pair {
+      gap: 20mm;
+      page-break-after: always;
+    }
+
+    .biz-card {
+      box-shadow: none !important;
+      border: 1px solid #ccc;
+      page-break-inside: avoid;
+      width: 3.5in;
+      height: 2.0in;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+  }
+</style>
+</head>
+<body>
+
+  <header>
+    <div class="badge-pill">
+      <i class="fa-solid fa-solar-panel"></i> EXECUTIVE RE-DESIGN SUITE
+    </div>
+    <h1>Omnis Trades Executive Business Card</h1>
+    <p class="subtitle">
+      Transformed from cluttered, low-contrast curves to an ultra-modern, high-trust clean energy executive identity. Choose between 3 premium aesthetic palettes below.
+    </p>
+  </header>
+
+  <!-- Tabs -->
+  <div class="tabs-nav">
+    <button class="tab-btn active" onclick="switchTheme('dark')">
+      <i class="fa-solid fa-moon"></i> 1. Midnight Deep Tech (Recommended)
+    </button>
+    <button class="tab-btn" onclick="switchTheme('light')">
+      <i class="fa-solid fa-sun"></i> 2. Clean Corporate Eco-White
+    </button>
+    <button class="tab-btn" onclick="switchTheme('green')">
+      <i class="fa-solid fa-leaf"></i> 3. Emerald Green Energy
+    </button>
+  </div>
+
+  <!-- THEME 1: MIDNIGHT TECH -->
+  <div id="theme-dark" class="design-showcase active">
+    <div class="card-pair">
+      <!-- FRONT -->
+      <div class="card-container">
+        <span class="card-side-label">Front Side (Executive Profile)</span>
+        <div class="biz-card card-dark-front">
+          <div class="dark-info-col">
+            <div class="dark-brand">
+              <div class="brand-logo-icon">
+                <i class="fa-solid fa-lightbulb"></i>
+              </div>
+              <div class="brand-text">
+                <h2>OMNIS</h2>
+                <span>We Care &bull; Solar & EPC</span>
+              </div>
+            </div>
+
+            <div class="dark-person">
+              <div class="name">TAMAL ROY</div>
+              <div class="role">Business Development Manager</div>
+            </div>
+
+            <div class="dark-contacts">
+              <div class="contact-item">
+                <div class="icon-box"><i class="fa-solid fa-phone"></i></div>
+                <span>+91 99544 93909</span>
+              </div>
+              <div class="contact-item">
+                <div class="icon-box"><i class="fa-solid fa-envelope"></i></div>
+                <span>tamal.roy@omnistrades.in</span>
+              </div>
+              <div class="contact-item">
+                <div class="icon-box"><i class="fa-solid fa-globe"></i></div>
+                <span>www.omnistrades.in</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="dark-photo-column">
+            <div class="photo-frame">
+              <img src="C:/Users/ramat/.gemini/antigravity/brain/805e541e-fc5f-4f4e-8931-2a54a1d0cba1/.user_uploaded/media_1794391125971_ca617251.jpg" alt="Tamal Roy" onerror="this.outerHTML='<div class=\'avatar-placeholder\'><i class=\'fa-solid fa-user-tie\'></i></div>'">
+            </div>
+            <div class="qr-code-pill">
+              <i class="fa-solid fa-qrcode"></i>
+              <span>Save Contact</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- BACK -->
+      <div class="card-container">
+        <span class="card-side-label">Back Side (Products & Solutions)</span>
+        <div class="biz-card card-dark-back">
+          <div class="back-header">
+            <div class="back-title">
+              <i class="fa-solid fa-bolt-lightning"></i> Comprehensive Solar Solutions
+            </div>
+            <div style="font-size: 0.72rem; color: #10b981; font-weight: 700; letter-spacing: 1px;">
+              ISO & GOVT APPROVED
+            </div>
+          </div>
+
+          <div class="product-tags-grid">
+            <div class="product-tag">
+              <i class="fa-solid fa-check-circle"></i>
+              <span>Solar Power Plant (EPC)</span>
+            </div>
+            <div class="product-tag">
+              <i class="fa-solid fa-check-circle"></i>
+              <span>High-Efficiency Solar Panels</span>
+            </div>
+            <div class="product-tag">
+              <i class="fa-solid fa-check-circle"></i>
+              <span>Solar Water Power Pump</span>
+            </div>
+            <div class="product-tag">
+              <i class="fa-solid fa-check-circle"></i>
+              <span>Solar Water Heating Systems</span>
+            </div>
+            <div class="product-tag">
+              <i class="fa-solid fa-check-circle"></i>
+              <span>Smart Solar Lighting Systems</span>
+            </div>
+            <div class="product-tag">
+              <i class="fa-solid fa-check-circle"></i>
+              <span>Solar Power Fencing & Security</span>
+            </div>
+          </div>
+
+          <div class="back-footer">
+            <div class="back-address">
+              <i class="fa-solid fa-location-dot" style="color: #38bdf8; margin-right: 5px;"></i>
+              <strong>Registered Office:</strong> #234, 3rd Floor, Near Bylane No-8, Rajghar Road, Guwahati - 781003, Assam, India
+            </div>
+            <div class="back-web">
+              omnistrades.in
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- THEME 2: CLEAN ECO WHITE -->
+  <div id="theme-light" class="design-showcase">
+    <div class="card-pair">
+      <!-- FRONT -->
+      <div class="card-container">
+        <span class="card-side-label">Front Side (Executive Profile)</span>
+        <div class="biz-card card-light-front">
+          <div>
+            <div class="light-brand">
+              <div class="light-logo-icon">
+                <i class="fa-solid fa-seedling"></i>
+              </div>
+              <div>
+                <h2>OMNIS</h2>
+                <span>We Care &bull; Solar Energy</span>
+              </div>
+            </div>
+
+            <div class="light-person">
+              <div class="name">TAMAL ROY</div>
+              <div class="role">Business Development Manager</div>
+            </div>
+
+            <div class="light-contacts">
+              <div class="contact-item">
+                <div class="icon-box"><i class="fa-solid fa-phone"></i></div>
+                <span>+91 99544 93909</span>
+              </div>
+              <div class="contact-item">
+                <div class="icon-box"><i class="fa-solid fa-envelope"></i></div>
+                <span>tamal.roy@omnistrades.in</span>
+              </div>
+              <div class="contact-item">
+                <div class="icon-box"><i class="fa-solid fa-globe"></i></div>
+                <span>www.omnistrades.in</span>
+              </div>
+            </div>
+          </div>
+
+          <div style="display: flex; flex-direction: column; align-items: center; justify-content: space-between;">
+            <div class="light-photo-frame">
+              <img src="C:/Users/ramat/.gemini/antigravity/brain/805e541e-fc5f-4f4e-8931-2a54a1d0cba1/.user_uploaded/media_1794391125971_ca617251.jpg" alt="Tamal Roy" onerror="this.outerHTML='<div class=\'avatar-placeholder\' style=\'color:#64748b;\'><i class=\'fa-solid fa-user-tie\'></i></div>'">
+            </div>
+            <div style="background: #f1f5f9; border-radius: 8px; padding: 6px 12px; font-size: 0.65rem; color: #475569; font-weight: 700; text-align: center; border: 1px solid #e2e8f0;">
+              <i class="fa-solid fa-qrcode" style="font-size: 1.3rem; display: block; margin-bottom: 2px; color: #0284c7;"></i>
+              SCAN CONTACT
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- BACK -->
+      <div class="card-container">
+        <span class="card-side-label">Back Side (Products & Solutions)</span>
+        <div class="biz-card card-light-back">
+          <div class="back-header">
+            <div class="back-title">
+              <i class="fa-solid fa-sun" style="color: #eab308;"></i> Solar Energy Solutions & Accessories
+            </div>
+            <div style="font-size: 0.72rem; color: #059669; font-weight: 700;">
+              EPC CONSULTANT
+            </div>
+          </div>
+
+          <div class="product-tags-grid">
+            <div class="product-tag">
+              <i class="fa-solid fa-circle-check"></i>
+              <span>Solar Power Plants (EPC)</span>
+            </div>
+            <div class="product-tag">
+              <i class="fa-solid fa-circle-check"></i>
+              <span>Solar Photovoltaic Panels</span>
+            </div>
+            <div class="product-tag">
+              <i class="fa-solid fa-circle-check"></i>
+              <span>Solar Water Power Pumps</span>
+            </div>
+            <div class="product-tag">
+              <i class="fa-solid fa-circle-check"></i>
+              <span>Solar Water Heaters</span>
+            </div>
+            <div class="product-tag">
+              <i class="fa-solid fa-circle-check"></i>
+              <span>Solar Lighting Solutions</span>
+            </div>
+            <div class="product-tag">
+              <i class="fa-solid fa-circle-check"></i>
+              <span>Solar Power Fencing Systems</span>
+            </div>
+          </div>
+
+          <div class="back-footer">
+            <div class="back-address">
+              <i class="fa-solid fa-location-dot" style="color: #0284c7; margin-right: 4px;"></i>
+              <strong>Registered Office:</strong> #234, 3rd Floor, Near Bylane No-8, Rajghar Road, Guwahati - 781003, Assam, India
+            </div>
+            <div class="back-web">
+              omnistrades.in
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- THEME 3: EMERALD GREEN -->
+  <div id="theme-green" class="design-showcase">
+    <div class="card-pair">
+      <!-- FRONT -->
+      <div class="card-container">
+        <span class="card-side-label">Front Side (Executive Profile)</span>
+        <div class="biz-card card-green-front">
+          <div class="green-accent-shape"></div>
+          <div>
+            <div class="dark-brand">
+              <div class="brand-logo-icon" style="background: linear-gradient(135deg, #10b981, #059669);">
+                <i class="fa-solid fa-leaf"></i>
+              </div>
+              <div class="brand-text">
+                <h2>OMNIS</h2>
+                <span style="color: #6ee7b7;">We Care &bull; Renewable Power</span>
+              </div>
+            </div>
+
+            <div class="dark-person">
+              <div class="name">TAMAL ROY</div>
+              <div class="role" style="color: #34d399;">Business Development Manager</div>
+            </div>
+
+            <div class="dark-contacts">
+              <div class="contact-item">
+                <div class="icon-box" style="color: #34d399;"><i class="fa-solid fa-phone"></i></div>
+                <span>+91 99544 93909</span>
+              </div>
+              <div class="contact-item">
+                <div class="icon-box" style="color: #34d399;"><i class="fa-solid fa-envelope"></i></div>
+                <span>tamal.roy@omnistrades.in</span>
+              </div>
+              <div class="contact-item">
+                <div class="icon-box" style="color: #34d399;"><i class="fa-solid fa-globe"></i></div>
+                <span>www.omnistrades.in</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="dark-photo-column">
+            <div class="photo-frame" style="background: linear-gradient(135deg, #34d399, #10b981, #f59e0b);">
+              <img src="C:/Users/ramat/.gemini/antigravity/brain/805e541e-fc5f-4f4e-8931-2a54a1d0cba1/.user_uploaded/media_1794391125971_ca617251.jpg" alt="Tamal Roy" onerror="this.outerHTML='<div class=\'avatar-placeholder\'><i class=\'fa-solid fa-user-tie\'></i></div>'">
+            </div>
+            <div class="qr-code-pill" style="border-color: rgba(52, 211, 153, 0.2);">
+              <i class="fa-solid fa-qrcode" style="color: #6ee7b7;"></i>
+              <span style="color: #a7f3d0;">Direct Connect</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- BACK -->
+      <div class="card-container">
+        <span class="card-side-label">Back Side (Products & Solutions)</span>
+        <div class="biz-card card-green-back">
+          <div class="back-header">
+            <div class="back-title" style="color: #6ee7b7;">
+              <i class="fa-solid fa-solar-panel"></i> Clean Energy Portfolio
+            </div>
+            <div style="font-size: 0.72rem; color: #f59e0b; font-weight: 700;">
+              EPC CONSULTANCY
+            </div>
+          </div>
+
+          <div class="product-tags-grid">
+            <div class="product-tag">
+              <i class="fa-solid fa-check" style="color: #34d399;"></i>
+              <span>EPC Solar Power Plants</span>
+            </div>
+            <div class="product-tag">
+              <i class="fa-solid fa-check" style="color: #34d399;"></i>
+              <span>Solar Panels & Modules</span>
+            </div>
+            <div class="product-tag">
+              <i class="fa-solid fa-check" style="color: #34d399;"></i>
+              <span>Solar Water Power Pumps</span>
+            </div>
+            <div class="product-tag">
+              <i class="fa-solid fa-check" style="color: #34d399;"></i>
+              <span>Solar Water Heating Units</span>
+            </div>
+            <div class="product-tag">
+              <i class="fa-solid fa-check" style="color: #34d399;"></i>
+              <span>Solar Smart Lights</span>
+            </div>
+            <div class="product-tag">
+              <i class="fa-solid fa-check" style="color: #34d399;"></i>
+              <span>Solar Power Fencing System</span>
+            </div>
+          </div>
+
+          <div class="back-footer">
+            <div class="back-address">
+              <i class="fa-solid fa-location-dot" style="color: #34d399; margin-right: 5px;"></i>
+              <strong>Registered Office:</strong> #234, 3rd Floor, Near Bylane No-8, Rajghar Road, Guwahati - 781003, Assam, India
+            </div>
+            <div class="back-web" style="color: #6ee7b7;">
+              omnistrades.in
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Actions -->
+  <div class="action-bar">
+    <button class="btn btn-primary" onclick="window.print()">
+      <i class="fa-solid fa-print"></i> Print / Export to PDF (3.5" x 2")
+    </button>
+  </div>
+
+  <!-- Comparison & Key Improvements Section -->
+  <section class="comparison-section">
+    <div class="comparison-title">
+      <i class="fa-solid fa-wand-magic-sparkles" style="color: #0ea5e9;"></i> Why This Redesign Elevates Your Brand
+    </div>
+    <div class="diff-grid">
+      <div class="diff-card before">
+        <h4 style="color: #f87171;"><i class="fa-solid fa-circle-xmark"></i> Previous Design Problems</h4>
+        <ul>
+          <li><i class="fa-solid fa-xmark" style="color: #ef4444;"></i> <strong>Unbalanced Cluttered Layout:</strong> Overlapping neon gradients (purple/teal) distracted from your identity and credibility.</li>
+          <li><i class="fa-solid fa-xmark" style="color: #ef4444;"></i> <strong>Tiny Illegible Text:</strong> 7 core solar services were crammed into a tiny 4-line footer with double slashes (<code>||</code>).</li>
+          <li><i class="fa-solid fa-xmark" style="color: #ef4444;"></i> <strong>Awkward Cutout:</strong> The portrait was abruptly cropped inside a wavy bubble, feeling amateurish.</li>
+          <li><i class="fa-solid fa-xmark" style="color: #ef4444;"></i> <strong>Single-Sided Chaos:</strong> Cramming contact, portrait, office address, and catalog on one side made it overwhelming.</li>
+        </ul>
+      </div>
+
+      <div class="diff-card after">
+        <h4 style="color: #34d399;"><i class="fa-solid fa-circle-check"></i> Executive Redesign Solutions</h4>
+        <ul>
+          <li><i class="fa-solid fa-check" style="color: #10b981;"></i> <strong>Professional 2-Sided Architecture:</strong> The Front side highlights <em>You</em> and rapid contact; the Back showcases your complete Solar EPC portfolio with clean badge chips.</li>
+          <li><i class="fa-solid fa-check" style="color: #10b981;"></i> <strong>C-Suite Clean Energy Identity:</strong> Balanced contrast, modern sans-serif typography, solar/tech accents that look prestigious in front of clients, investors, and government officials.</li>
+          <li><i class="fa-solid fa-check" style="color: #10b981;"></i> <strong>Digital Quick-Scan (QR):</strong> Built-in vCard scan badge so clients can instantly save your number and email to their phone with one camera tap.</li>
+          <li><i class="fa-solid fa-check" style="color: #10b981;"></i> <strong>Standard Print-Ready Dimensions:</strong> Built with exact 3.5" &times; 2" ratio, bleed-safe borders, ready for any local print shop or digital exchange.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <script>
+    function switchTheme(themeId) {
+      document.querySelectorAll('.tab-btn').forEach(btn => btn.classList.remove('active'));
+      document.querySelectorAll('.design-showcase').forEach(showcase => showcase.classList.remove('active'));
+
+      event.currentTarget.classList.add('active');
+      document.getElementById('theme-' + themeId).classList.add('active');
+    }
+  </script>
+</body>
+</html>

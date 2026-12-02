@@ -106,5 +106,17 @@
     "image": "/assets/patron_members/nipen_boro.webp",
     "description": "Joint Secretary directing traditional Wooden Dummy (Muk Yan Jong) techniques, national events, and inter-state association expansion.",
     "badges": ["Joint Secretary India", "Wooden Dummy Specialist", "National Executive"]
+  },
+  {
+    "id": "patron-adequate-ahmed-laskar",
+    "name": "Mr. Adequate Ahmed Laskar",
+    "role": "Member of WCMAA India",
+    "designation": "Member",
+    "department": "Wing Chun Self Defence & Traditional Practice",
+    "districtState": "WCMAA India",
+    "category": "Association Members",
+    "image": "/assets/patron_members/adequate_ahmed_laskar.webp",
+    "description": "Official member of Wing Chun Martial Arts Association India, dedicated to traditional Wing Chun Kung Fu self-defense principles and Butterfly Swords practice.",
+    "badges": ["Member", "WCMAA India", "Wing Chun Self Defence"]
   }
 ]
