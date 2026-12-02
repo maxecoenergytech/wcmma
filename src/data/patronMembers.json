@@ -1,5 +1,17 @@
 [
   {
+    "id": "patron-sushil-lyndo",
+    "name": "Mr. Sushil Lyndo",
+    "role": "Vice President of WCMAA India",
+    "designation": "Vice President",
+    "department": "National Executive Directorate",
+    "districtState": "All-India / National Directorate",
+    "category": "National Executive",
+    "image": "/assets/patron_members/sushil_lyndo.webp",
+    "description": "Vice President of Wing Chun Martial Arts Association India, supporting national executive governance, inter-state chapter coordination, and preservation of traditional Wing Chun discipline across India.",
+    "badges": ["Vice President", "WCMAA India", "National Executive"]
+  },
+  {
     "id": "patron-adv-idrish-chaudhary",
     "name": "Adv. Idrish Chaudhary",
     "role": "Legal Advisor of WCMAA. INDIA",
